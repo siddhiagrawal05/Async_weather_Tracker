@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", "Segoe UI Emoji", sans-serif;
+    background: linear-gradient(to bottom, #1e2a5a, #283c86);
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 85%;
+    margin-top: 25px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.top-section {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    color: black;
+    padding: 16px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+input[type="text"] {
+    width: 65%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+    padding: 6px 13px;
+    background: orangered;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+.history {
+    margin-top: 20px;
+}
+
+#historyList {
+    padding: 0;
+}
+
+#historyList li {
+    list-style: none;
+    display: inline-block;
+    background: orangered;
+    color: white;
+    padding: 6px 12px;
+    margin: 5px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.weather-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 10px;
+    margin: 6px 0;
+    border-left: 3px solid orangered;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.event {
+    margin-top: 25px;
+    background: white;
+    color: black;
+}
+
+#logs {
+    max-height: 200px;
+    overflow-y: auto;
+    font-family: monospace;
+    white-space: pre-line;
+    background-color: #283c86;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .top-section {
+        flex-direction: column;
+    }
+}
